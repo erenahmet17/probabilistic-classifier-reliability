@@ -1,0 +1,29 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw datasets, intermediate parquets & trained model binaries
+*.csv.gz
+*.parquet
+*.joblib
+*.pkl
+*.tsv
+*.vcf
+*.vcf.gz
+/veri/
+lendingclub/veri/ham/
+lendingclub/veri/tahminler/
+lendingclub/veri/degerlendirme/
+lendingclub/modeller/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env

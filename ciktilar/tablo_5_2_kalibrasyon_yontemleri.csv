@@ -1,0 +1,34 @@
+küme,yöntem,alt grup,n,ROC-AUC,Brier,ECE (M=10)
+test,ham,tümü,5261,0.9706,0.0630,0.0092
+test,ham,AF yok,1568,0.9854,0.0656,0.1237
+test,ham,AF gözlenen,3693,0.9542,0.0620,0.0489
+test,Platt (global),tümü,5261,0.9706,0.0633,0.0120
+test,Platt (global),AF yok,1568,0.9854,0.0698,0.1298
+test,Platt (global),AF gözlenen,3693,0.9542,0.0606,0.0413
+test,izotonik (global),tümü,5261,0.9701,0.0639,0.0137
+test,izotonik (global),AF yok,1568,0.9851,0.0717,0.1291
+test,izotonik (global),AF gözlenen,3693,0.9536,0.0606,0.0405
+test,Platt (grup bazlı),tümü,5261,0.9844,0.0457,0.0082
+test,Platt (grup bazlı),AF yok,1568,0.9854,0.0211,0.0133
+test,Platt (grup bazlı),AF gözlenen,3693,0.9542,0.0561,0.0087
+test,izotonik (grup bazlı),tümü,5261,0.9840,0.0463,0.0103
+test,izotonik (grup bazlı),AF yok,1568,0.9847,0.0225,0.0108
+test,izotonik (grup bazlı),AF gözlenen,3693,0.9541,0.0565,0.0109
+gen_test,ham,tümü,13280,0.9694,0.0637,0.0091
+gen_test,ham,AF yok,3786,0.9795,0.0677,0.1289
+gen_test,ham,AF gözlenen,9494,0.9501,0.0621,0.0387
+gen_test,Platt (global),tümü,13280,0.9694,0.0642,0.0165
+gen_test,Platt (global),AF yok,3786,0.9795,0.0723,0.1357
+gen_test,Platt (global),AF gözlenen,9494,0.9501,0.0609,0.0310
+gen_test,izotonik (global),tümü,13280,0.9690,0.0650,0.0178
+gen_test,izotonik (global),AF yok,3786,0.9795,0.0749,0.1361
+gen_test,izotonik (global),AF gözlenen,9494,0.9494,0.0610,0.0297
+gen_test,Platt (grup bazlı),tümü,13280,0.9814,0.0488,0.0121
+gen_test,Platt (grup bazlı),AF yok,3786,0.9795,0.0229,0.0074
+gen_test,Platt (grup bazlı),AF gözlenen,9494,0.9501,0.0591,0.0161
+gen_test,izotonik (grup bazlı),tümü,13280,0.9806,0.0491,0.0124
+gen_test,izotonik (grup bazlı),AF yok,3786,0.9783,0.0235,0.0063
+gen_test,izotonik (grup bazlı),AF gözlenen,9494,0.9493,0.0593,0.0160
+ekim,ham,tümü,4541,0.9727,0.0602,0.0191
+ekim,Platt (global),tümü,4541,0.9727,0.0597,0.0143
+ekim,izotonik (global),tümü,4541,0.9724,0.0599,0.0142
